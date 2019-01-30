@@ -19,7 +19,7 @@ As account volumes increase and network expands the demand for Seeds will rise. 
 
 - **Cultivating High Confidence for SEEDS Core-Team**
 
-# **The Foundations of** Light**:**
+# **The Foundations of Light:**
 
 - **Distribute Light Tokens, and develop SEEDS initial protocols.**
 - **Build, manage and evolve SEEDS applications.**
