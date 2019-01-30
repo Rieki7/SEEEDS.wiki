@@ -6,7 +6,7 @@
 
 ***flourish -** verb: grow or develop in a healthy or vigorous way, especially as the result of a particularly congenial environment.
 
-*SEEEDS is shortened to SEEDS throughout this document.*
+*SEEEDS is shortened to SEEDS throughout this wiki.*
 
 Our purpose is creating a more beautiful, healthy, free, and connected-society where humanity and life on our planet can more easily flourish. 
 
