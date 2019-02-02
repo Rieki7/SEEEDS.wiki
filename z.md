@@ -1,4 +1,3 @@
-<div class= text-justify>
 "Fiat is a problem because it's not backed by anything!" - A concerned citizen. **FALSE**
 # <center> Welcome to Episode 1 of the Crypto Economic Series </center>
 Economics is daunting, the capacity released with decentralized blockchains is near-infinite. Put them together and it's obvious why many people are left confused and unaware.
@@ -15,20 +14,20 @@ Backing our mediums of exchange creates an abundance of the mechanism or item of
 This was true for gold-backed dollars, it is true for debt & taxes-backed national currencies and is true for the 'work'-backed Bitcoin.
 ## Gold
 [![Bank-Of-England-Gold-Vault.jpg](https://steemitimages.com/DQmeKAR3nziozLFixveK8F8XigtAErsdwnnxq7SxXas71Tj/Bank-Of-England-Gold-Vault.jpg)](https://www.bullionstar.com/blogs/koos-jansen/guest-post-australia-audits-gold-reserves-at-boe/)
-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
 Consider the absurdity as we destroy mountains, forests, and ecosystems in search for gold. So, we can waste countless hours of human productivity digging it up, shipping it around, and purifying it; just so we can lock it in expensive vaults right back under-ground and further waste human time guarding it. All of this, so humans could feel 'secure' knowing that their paper money was 'backed' by something.
 ## National Currencies
 ### Debt
 [![Total-Global-Debt-2007-2017.png](https://steemitimages.com/DQmRqEYX3pvViA7nxRoMMBgHaAaofZvPwz3M1vJvg4zTcHZ/Total-Global-Debt-2007-2017.png)](https://srsroccoreport.com/total-world-debt-rising-nearly-three-times-fast-total-global-wealth/)
-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
 At present our national currencies are backed by debt, or the promise to pay it back. In short, this was a bankers solution to countries who might otherwise create too much money and cause hyper-inflation. So, now the world is [233 trillion dollars in debt!](https://www.cnbc.com/2018/01/05/global-debt-level-hits-233-trillion-record-high-in-q3-2017iif.html)
 ### Interest and Taxes
 [![tax rate.png](https://steemitimages.com/DQmSbyufmFmTtQgBGvsMkiVzQ54iUc1zzC3FFHeGMD79K81/tax%20rate.png)](https://www.quora.com/What-has-been-Americas-average-tax-rate-over-history)
-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
 Increasing debt equates to increasing interest payments. This means that nations will need to tax their populations at an ever increasing rate to pay back the debt and interest created when making money. This has resulted in an abundance of taxes. We all love them!
 ##  Bitcoin (Proof Of Work)
 [![bitcoin mining.jpeg](https://steemitimages.com/DQmUfqgb9UrUBL9N4SKPfjtd9LMA2txhCNmyprMHELAmckj/bitcoin%20mining.jpeg)](https://spectrum.ieee.org/computing/networks/why-the-biggest-bitcoin-mines-are-in-china)
-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------
 I probably don't need to tell you this. But the electricity used to secure BTC is outrageous. Some estimates average that for a single BTC transaction it takes up about as much energy as a [house would in a month](https://motherboard.vice.com/en_us/article/ywbbpm/bitcoin-mining-electricity-consumption-ethereum-energy-climate-change).
 This is because POW is 'backed' by processing power. Which creates an abundance of said processing. Which in the real world is an environmental catastrophe and monumental waste of energy, money and physical resources.
 ##  POS (Proof of Stake)
@@ -65,6 +64,6 @@ Follow [Light Alchemists](https://steemit.com/@lightalchemists) to be the first 
 ## <center> The Next Episode </center>
 Inflation. Discussing the myth that crypto-currencies (not tokens or assets) have value because of their limited supply; how fixed or no inflation is a design flaw and suggestions to create favorable inflation.
 Due to be released 26-3-18
-</div>
+
 
 cryptocurrency money blockchain crypto economics
